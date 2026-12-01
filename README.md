@@ -1,62 +1,107 @@
-<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:FF7300&height=220&section=header&text=Usman%20Farooq&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=API%20%26%20Integration%20Engineer%20%7C%20WSO2%20%7C%20Docker%20%7C%20CI%2FCD&descAlignY=58&descSize=18" width="100%"/>
+# Usman Farooq
 
-<a href="https://github.com/usmanfarooq317">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF7300&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Integration+Engineer+%40+ArcanaInfo;Building+enterprise+APIs+for+Telecom+%26+FinTech;WSO2+Certified+%E2%9C%94+API+Manager+%C2%B7+Micro+Integrator;Ship+it.+Monitor+it.+Fix+it.+Repeat." alt="Typing SVG" />
-</a>
+### Software Engineer · API & Integration Developer
+
+WSO2 &nbsp;|&nbsp; Enterprise Integration &nbsp;|&nbsp; Docker & CI/CD &nbsp;|&nbsp; Telecom & FinTech
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=usmanfarooq317&label=Profile%20Views&color=FF7300&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/badge/Open%20to-Opportunities-2ea44f?style=for-the-badge" alt="open"/>
-
-<br/><br/>
-
-<a href="mailto:usmanfarooq317@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:usmanfarooq317@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://linkedin.com/in/usmanfarooq317"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://usman-portfolio-liard.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://usman-portfolio-liard.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=usmanfarooq317&label=Profile%20Views&color=0A66C2&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a **Software Engineer** who builds and runs enterprise APIs and integrations for **Telecom and FinTech** systems. Day to day that means WSO2, REST and SOAP services, Docker, CI/CD, and tracking down production issues.
 
 | | |
 |---|---|
-| 🧑‍💻 **Role** | Integration Engineer at **ArcanaInfo** (Sep 2025 – Present) |
-| 📍 **Location** | Rawalpindi, Pakistan |
-| 🏭 **Domains** | Telecom · FinTech |
-| 🧰 **Core stack** | WSO2 · NestJS · TypeScript · Docker · Kubernetes · Linux |
-| 🎯 **Focus** | Enterprise APIs, CI/CD automation, cloud-native deployments |
-| 🏅 **Certified** | WSO2 Micro Integrator Developer V4 · WSO2 API Manager Developer V4 · Choreo Identity Server Developer V7 |
+| **Role** | Integration Engineer at **ArcanaInfo** (Sep 2025 – Present) |
+| **Location** | Rawalpindi, Pakistan |
+| **Domains** | Telecom · FinTech |
+| **Core stack** | WSO2 · NestJS · TypeScript · Docker · Kubernetes · Linux |
+| **Focus** | Enterprise APIs, CI/CD automation, cloud-native deployments |
 
 ---
 
-## ⚡ What I Do
+## Certifications
+
+| Certification | Version |
+|---|:---:|
+| **WSO2 Certified Micro Integrator Developer** | V4 |
+| **WSO2 Certified API Manager Developer** | V4 |
+| **Choreo Certified Identity Server Developer** | V7 |
+
+---
+
+## Technical Skills
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔗 Enterprise Integration
-- Build and manage APIs on **WSO2 API Manager**
-- Develop mediation flows on **Micro Integrator / Enterprise Integrator**
-- REST ⇄ SOAP integration & payload transformation
-- API security, throttling & Developer Portal management
+**Integration & Middleware**
+
+![WSO2 API Manager](https://img.shields.io/badge/WSO2_API_Manager-0A66C2?style=flat-square)
+![Micro Integrator](https://img.shields.io/badge/Micro_Integrator-0A66C2?style=flat-square)
+![Enterprise Integrator](https://img.shields.io/badge/Enterprise_Integrator-0A66C2?style=flat-square)
+![Identity Server](https://img.shields.io/badge/Identity_Server-0A66C2?style=flat-square)
+![Ballerina](https://img.shields.io/badge/Ballerina-0A66C2?style=flat-square)
+![REST](https://img.shields.io/badge/REST_APIs-1F2937?style=flat-square)
+![SOAP](https://img.shields.io/badge/SOAP_APIs-1F2937?style=flat-square)
+
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![XML](https://img.shields.io/badge/XML-1F2937?style=flat-square)
+
+**Backend & Databases**
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Backend & DevOps
-- REST backends with **NestJS, TypeScript, Prisma, PostgreSQL**
-- JWT auth, Dockerized deployments, NGINX reverse proxy
-- CI/CD with **GitHub Actions & Jenkins** → **AWS EC2**
-- Monitoring with **Kafka, Elasticsearch & Kibana**
+**DevOps & Cloud**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
+
+**Monitoring & Messaging**
+
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Apidog](https://img.shields.io/badge/Apidog-1F2937?style=flat-square)
 
 </td>
 </tr>
@@ -64,106 +109,65 @@ I'm a **Software Engineer** who builds and runs enterprise APIs and integrations
 
 ---
 
-## 🛠️ Tech Arsenal
+## Professional Experience
 
-<div align="center">
+### Integration Engineer — ArcanaInfo
+*Islamabad, Pakistan &nbsp;·&nbsp; September 2025 – Present*
 
-**Integration & Middleware**
+Develop and support enterprise integration solutions for Telecom and FinTech clients on the WSO2 platform.
 
-<img src="https://img.shields.io/badge/WSO2_API_Manager-FF7300?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Micro_Integrator-FF7300?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Enterprise_Integrator-FF7300?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Identity_Server-FF7300?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Ballerina-20B2AA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/REST-0096D6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOAP-0052CC?style=for-the-badge"/>
+- Develop and manage enterprise APIs on WSO2 technologies across production environments
+- Publish and maintain APIs in WSO2 API Manager: endpoint configuration, security policies, throttling and Developer Portal management
+- Implement request/response handling, payload transformation and backend service integration (REST and SOAP)
+- Configure and maintain integration environments; support deployments, testing and monitoring
+- Troubleshoot production issues and perform root cause analysis with senior engineers and cross-functional teams
 
-<br/><br/>
-
-**Languages · Backend · Databases · DevOps · Tools**
-
-<img src="https://skillicons.dev/icons?i=py,js,ts,bash,nodejs,nestjs,flask,django,postgres,mysql,mongodb,sqlite,prisma,docker,kubernetes,openshift,jenkins,githubactions,aws,linux,nginx,kafka,elasticsearch,git,github,gitlab,postman&perline=9" />
-
-</div>
-
----
-
-## 💼 Experience
-
-```diff
-+ Integration Engineer @ ArcanaInfo            [ Sep 2025 – Present | Islamabad ]
-```
-- Develop and manage enterprise APIs on **WSO2** across production environments (Telecom & FinTech)
-- Publish APIs, configure endpoints, apply security policies & throttling, manage the Developer Portal
-- Handle request/response processing, payload transformation and backend service integration
-- Support deployments, testing, monitoring and troubleshooting of integration services
-- Work with senior engineers and cross-functional teams to resolve production issues
-
-```diff
-+ Backend Developer Intern @ AG Infotech       [ Jun 2024 – Aug 2024 | Islamabad ]
-```
-- Built REST APIs with **NestJS** using clean architecture
-- Designed **PostgreSQL** schemas with **Prisma ORM**; implemented **JWT** authentication & authorization
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **⚙️ Automated CI/CD Pipeline** | Builds, tests, containerizes and deploys from GitHub straight to AWS EC2 | `GitHub Actions` `Docker` `AWS EC2` `NGINX` |
-| **📡 Kafka Real-Time Dashboard** | Event-driven monitoring with live log streaming | `Kafka` `Flask` `Elasticsearch` `Kibana` `WebSocket` |
-| **🧭 NGINX Proxy & ELK Monitoring** | Reverse proxy with centralized logging across services | `NGINX` `Docker` `Fluent-Bit` `Elasticsearch` `Kibana` |
-| **🔐 Dockerized Auth Hub** | Secure JWT authentication platform | `NestJS` `PostgreSQL` `Docker` `NGINX` |
-| **🛒 E-Commerce Backend APIs** | Products, orders & CRUD with Swagger docs | `NestJS` `Prisma` `PostgreSQL` |
-| **🔁 Jenkins CI/CD Flask APIs** | Fully automated build & deploy pipeline | `Flask` `Jenkins` `Docker` `AWS EC2` |
-| **🩺 Kidney Stone Prediction** | ML-based prediction with patient management (academic) | `Django` `SQLite` `ML` |
-
-> 🌐 More on my portfolio: **[usman-portfolio-liard.vercel.app](https://usman-portfolio-liard.vercel.app/)**
-
----
-
-## 📜 Certifications & Achievements
-
-<div align="center">
-
-| 🏅 Certification | Version |
-|---|:---:|
-| **WSO2 Certified Micro Integrator Developer** | V4 |
-| **WSO2 Certified API Manager Developer** | V4 |
-| **Choreo Certified Identity Server Developer** | V7 |
-
-</div>
-
-- 🏁 CTF Participation Certificate — Military College of Signals
-- 🎓 BS Computer Science — National University of Modern Languages (NUML), 2021–2025
-
----
-
-## 🧪 Currently
-
-```bash
-$ cat currently.txt
-> Building enterprise integrations for Telecom & FinTech
-> Going deeper on WSO2 API Manager, Micro Integrator & Identity Server
-> Exploring Kubernetes, OpenShift & CI/CD automation
-> Learning distributed systems & event-driven architecture
-```
-
----
-
-## 🤝 Let's Connect
-
-Got an integration challenge, an API to design, or a pipeline to automate? Let's talk.
-
-<div align="center">
-
-📧 **usmanfarooq317@gmail.com** &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/usmanfarooq317) &nbsp;·&nbsp; 🌐 [Portfolio](https://usman-portfolio-liard.vercel.app/)
+**Technologies:** WSO2 API Manager · Micro Integrator · Enterprise Integrator · Identity Server · REST · SOAP · XML · Docker · Linux · GitHub · CI/CD
 
 <br/>
 
-*"Building scalable APIs, enterprise integrations, and cloud-native backends — one commit at a time."*
+### Backend Developer Intern — AG Infotech
+*Islamabad, Pakistan &nbsp;·&nbsp; June 2024 – August 2024*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:FF7300&height=120&section=footer" width="100%"/>
+- Built REST APIs with NestJS following clean architecture principles
+- Designed PostgreSQL databases with Prisma ORM
+- Implemented JWT-based authentication and authorization
+
+**Technologies:** NestJS · Node.js · TypeScript · JavaScript · PostgreSQL · Prisma · JWT
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **Automated CI/CD Pipeline** | Builds, tests, containerizes and deploys applications from GitHub to AWS EC2 | GitHub Actions, Docker, AWS EC2, NGINX |
+| **Kafka Real-Time Dashboard** | Event-driven monitoring dashboard with live log streaming | Kafka, Flask, Elasticsearch, Kibana, WebSocket |
+| **NGINX Reverse Proxy & ELK Monitoring** | Multi-service setup with centralized logging and monitoring | NGINX, Docker, Fluent-Bit, Elasticsearch, Kibana |
+| **Dockerized Authentication Hub** | Secure JWT authentication platform | NestJS, PostgreSQL, Docker, NGINX |
+| **E-Commerce Backend APIs** | Product and order management APIs with Swagger docs | NestJS, Prisma, PostgreSQL |
+| **Jenkins CI/CD Flask APIs** | Flask APIs with a fully automated build and deploy pipeline | Flask, Jenkins, Docker, AWS EC2 |
+| **Kidney Stone Prediction System** | ML-based prediction with appointment and patient management (academic) | Django, SQLite, ML |
+
+More work on my portfolio: **[usman-portfolio-liard.vercel.app](https://usman-portfolio-liard.vercel.app/)**
+
+---
+
+## Education & Achievements
+
+- **BS Computer Science** — National University of Modern Languages (NUML), 2021 – 2025
+- **CTF Participation Certificate** — Military College of Signals
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+Open to discussing enterprise integration, API design and DevOps automation.
+
+<a href="mailto:usmanfarooq317@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/usmanfarooq317"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://usman-portfolio-liard.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
