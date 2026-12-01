@@ -22,24 +22,18 @@
 
 ---
 
-## `~/about-me`
+## 👨‍💻 About Me
 
-```ts
-const usman = {
-  role:     "Software Engineer | API & Integration Developer",
-  company:  "ArcanaInfo (Integration Engineer, Sep 2025 – Present)",
-  location: "Rawalpindi, Pakistan 🇵🇰",
-  domains:  ["Telecom", "FinTech"],
-  stack:    ["WSO2", "NestJS", "TypeScript", "Docker", "Kubernetes", "Linux"],
-  certifications: [
-    "WSO2 Certified Micro Integrator Developer – V4",
-    "WSO2 Certified API Manager Developer – V4",
-    "Choreo Certified Identity Server Developer – V7",
-  ],
-  currentlyFocusedOn: "Enterprise APIs, CI/CD automation & cloud-native deployments",
-  funFact: "I debug production issues for a living — and enjoy it. 🔍",
-};
-```
+I'm a **Software Engineer** who builds and runs enterprise APIs and integrations for **Telecom and FinTech** systems. Day to day that means WSO2, REST and SOAP services, Docker, CI/CD, and tracking down production issues.
+
+| | |
+|---|---|
+| 🧑‍💻 **Role** | Integration Engineer at **ArcanaInfo** (Sep 2025 – Present) |
+| 📍 **Location** | Rawalpindi, Pakistan |
+| 🏭 **Domains** | Telecom · FinTech |
+| 🧰 **Core stack** | WSO2 · NestJS · TypeScript · Docker · Kubernetes · Linux |
+| 🎯 **Focus** | Enterprise APIs, CI/CD automation, cloud-native deployments |
+| 🏅 **Certified** | WSO2 Micro Integrator Developer V4 · WSO2 API Manager Developer V4 · Choreo Identity Server Developer V7 |
 
 ---
 
@@ -143,19 +137,6 @@ const usman = {
 
 - 🏁 CTF Participation Certificate — Military College of Signals
 - 🎓 BS Computer Science — National University of Modern Languages (NUML), 2021–2025
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=usmanfarooq317&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmanfarooq317&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=usmanfarooq317&theme=tokyonight&hide_border=true&background=0d1117" />
-
-</div>
 
 ---
 
