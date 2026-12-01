@@ -1,78 +1,108 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Usman Farooq – Software Engineer, API & Integration Developer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,100:1f6feb&text=Usman%20Farooq&fontSize=56&fontColor=e6edf3&fontAlignY=40&section=header" width="100%" alt="Usman Farooq"/>
 
-<br/>
+<h3>Software Engineer &nbsp;·&nbsp; API &amp; Integration Developer &nbsp;·&nbsp; WSO2 Certified</h3>
 
 <a href="mailto:usmanfarooq317@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff"/></a>
 <a href="https://linkedin.com/in/usmanfarooq317"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff"/></a>
 <a href="https://usman-portfolio-liard.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=58a6ff"/></a>
-<img src="https://komarev.com/ghpvc/?username=usmanfarooq317&label=Profile%20Views&color=0d1117&labelColor=161b22&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=usmanfarooq317&label=Profile%20Views&color=1f6feb&labelColor=0d1117&style=for-the-badge"/>
 
 </div>
 
 <br/>
 
-## `01` &nbsp;System Overview
+```bash
+usman@integration-lab:~$ whoami
+usman_farooq
 
-> I design, build and operate the integration layer that connects business systems — APIs, mediation flows, security and the pipelines that ship them.
+usman@integration-lab:~$ cat role.json
+{
+  "title":    "Integration Engineer @ ArcanaInfo",
+  "domains":  ["Telecom", "FinTech"],
+  "platform": "WSO2 API Manager | Micro Integrator | Enterprise Integrator | Identity Server",
+  "delivery": "Docker | Kubernetes | Jenkins | GitHub Actions | AWS EC2",
+  "base":     "Rawalpindi, Pakistan",
+  "status":   "open to interesting integration problems"
+}
 
-| Property | Value |
-|:--|:--|
-| **Role** | Integration Engineer — ArcanaInfo (Sep 2025 – present) |
-| **Domains** | Telecom · FinTech |
-| **Platform** | WSO2 API Manager · Micro Integrator · Enterprise Integrator · Identity Server |
-| **Backend** | NestJS · TypeScript · Node.js · Python · PostgreSQL · Prisma |
-| **Delivery** | Docker · Kubernetes · OpenShift · Jenkins · GitHub Actions · AWS EC2 |
-| **Base** | Rawalpindi, Pakistan |
+usman@integration-lab:~$ _
+```
 
-<br/>
+---
 
-## `02` &nbsp;How a Request Flows Through My Work
+## 🔌 &nbsp;What happens when a request hits my APIs
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant C as Client
+    participant G as WSO2 API Manager
+    participant M as Micro Integrator
+    participant B as Backend Service
+
+    C->>G: API request
+    G->>G: Authenticate · Authorize · Throttle
+    G->>M: Forward to integration layer
+    M->>M: Validate · Transform payload
+    M->>B: REST / SOAP call
+    B-->>M: Backend response
+    M-->>G: Mapped response
+    G-->>C: Final response + analytics event
+```
+
+---
+
+## 🚀 &nbsp;How it ships
 
 ```mermaid
 flowchart LR
-    A["Client / Channel"] <--> B["WSO2 API Manager<br/>Gateway · Security · Throttling"]
-    B <--> C["Micro Integrator<br/>Mediation · Transformation"]
-    C <--> D["Backend Services<br/>REST · SOAP · XML"]
-    B -.-> E["Monitoring<br/>Logs · Analytics"]
-    C -.-> E
+    A["git push"] --> B["GitHub Actions<br/>Jenkins"]
+    B --> C["Build & Test"]
+    C --> D["Docker Image"]
+    D --> E["AWS EC2<br/>NGINX"]
+    E --> F["Kafka · Elasticsearch<br/>Kibana"]
 
-    classDef edge fill:#161b22,stroke:#58a6ff,color:#e6edf3,stroke-width:1.5px;
-    classDef core fill:#0b2a4a,stroke:#58a6ff,color:#e6edf3,stroke-width:2px;
-    class A,D,E edge;
-    class B,C core;
+    classDef n fill:#0d1117,stroke:#1f6feb,color:#e6edf3,stroke-width:2px;
+    class A,B,C,D,E,F n;
 ```
 
-And how it gets shipped:
+---
+
+## 🧬 &nbsp;Career `git log`
 
 ```mermaid
-flowchart LR
-    G["git push"] --> CI["GitHub Actions<br/>Jenkins"]
-    CI --> T["Build & Test"]
-    T --> I["Docker Image"]
-    I --> R["AWS EC2<br/>NGINX"]
-    R --> M["Kafka · Elasticsearch<br/>Kibana"]
-
-    classDef step fill:#161b22,stroke:#58a6ff,color:#e6edf3,stroke-width:1.5px;
-    class G,CI,T,I,R,M step;
+%%{init: {'theme':'base','themeVariables':{'git0':'#1f6feb','git1':'#58a6ff','git2':'#3fb950','gitBranchLabel0':'#ffffff','gitBranchLabel1':'#ffffff','gitBranchLabel2':'#ffffff'}}}%%
+gitGraph
+    commit id: "BS Computer Science · NUML" tag: "2021"
+    branch internship
+    checkout internship
+    commit id: "Backend Intern · NestJS · AG Infotech" tag: "2024"
+    checkout main
+    merge internship
+    commit id: "Graduated BSCS" tag: "2025"
+    branch integration
+    checkout integration
+    commit id: "Integration Engineer · ArcanaInfo" tag: "Sep 2025"
+    commit id: "WSO2 · APIM · MI · Identity Server"
 ```
 
-<br/>
+---
 
-## `03` &nbsp;Certifications
+## 🏅 &nbsp;Certifications
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/WSO2_Certified-Micro_Integrator_Developer_V4-0d1117?style=for-the-badge&labelColor=0A66C2"/>
-<img src="https://img.shields.io/badge/WSO2_Certified-API_Manager_Developer_V4-0d1117?style=for-the-badge&labelColor=0A66C2"/>
-<img src="https://img.shields.io/badge/Choreo_Certified-Identity_Server_Developer_V7-0d1117?style=for-the-badge&labelColor=0A66C2"/>
+<img src="https://img.shields.io/badge/WSO2_Certified-Micro_Integrator_Developer_V4-0d1117?style=for-the-badge&labelColor=1f6feb"/>
+<img src="https://img.shields.io/badge/WSO2_Certified-API_Manager_Developer_V4-0d1117?style=for-the-badge&labelColor=1f6feb"/>
+<img src="https://img.shields.io/badge/Choreo_Certified-Identity_Server_Developer_V7-0d1117?style=for-the-badge&labelColor=1f6feb"/>
 
 </div>
 
-<br/>
+---
 
-## `04` &nbsp;Tech Stack
+## 🧰 &nbsp;Tech Stack
 
 <table>
 <tr>
@@ -80,11 +110,11 @@ flowchart LR
 
 **Integration & Middleware**
 
-![WSO2 API Manager](https://img.shields.io/badge/WSO2_API_Manager-0A66C2?style=flat-square)
-![Micro Integrator](https://img.shields.io/badge/Micro_Integrator-0A66C2?style=flat-square)
-![Enterprise Integrator](https://img.shields.io/badge/Enterprise_Integrator-0A66C2?style=flat-square)
-![Identity Server](https://img.shields.io/badge/Identity_Server-0A66C2?style=flat-square)
-![Ballerina](https://img.shields.io/badge/Ballerina-0A66C2?style=flat-square)
+![WSO2 API Manager](https://img.shields.io/badge/WSO2_API_Manager-1f6feb?style=flat-square)
+![Micro Integrator](https://img.shields.io/badge/Micro_Integrator-1f6feb?style=flat-square)
+![Enterprise Integrator](https://img.shields.io/badge/Enterprise_Integrator-1f6feb?style=flat-square)
+![Identity Server](https://img.shields.io/badge/Identity_Server-1f6feb?style=flat-square)
+![Ballerina](https://img.shields.io/badge/Ballerina-1f6feb?style=flat-square)
 ![REST](https://img.shields.io/badge/REST-30363d?style=flat-square)
 ![SOAP](https://img.shields.io/badge/SOAP-30363d?style=flat-square)
 ![XML](https://img.shields.io/badge/XML-30363d?style=flat-square)
@@ -138,9 +168,9 @@ flowchart LR
 </tr>
 </table>
 
-<br/>
+---
 
-## `05` &nbsp;Experience
+## 💼 &nbsp;Experience
 
 <details open>
 <summary><b>Integration Engineer</b> · ArcanaInfo &nbsp;<code>Sep 2025 → Present</code> &nbsp;·&nbsp; Islamabad</summary>
@@ -151,10 +181,10 @@ Building and supporting enterprise integrations for Telecom and FinTech platform
 
 | Area | What I do |
 |:--|:--|
-| **API lifecycle** | Publish and maintain APIs in WSO2 API Manager — endpoints, security policies, throttling, Developer Portal |
-| **Integration** | Request/response handling, payload transformation and backend service integration over REST and SOAP |
+| **API lifecycle** | Publish and maintain APIs in WSO2 API Manager: endpoints, security policies, throttling, Developer Portal |
+| **Integration** | Request/response handling, payload transformation and backend integration over REST and SOAP |
 | **Environments** | Configure and maintain integration environments; support deployments, testing and monitoring |
-| **Production** | Troubleshoot incidents and run root cause analysis alongside senior engineers and cross-functional teams |
+| **Production** | Troubleshoot incidents and run root cause analysis with senior engineers and cross-functional teams |
 
 `WSO2 API Manager` `Micro Integrator` `Enterprise Integrator` `Identity Server` `REST` `SOAP` `XML` `Docker` `Linux` `CI/CD`
 
@@ -175,9 +205,9 @@ Building and supporting enterprise integrations for Telecom and FinTech platform
 
 </details>
 
-<br/>
+---
 
-## `06` &nbsp;Featured Projects
+## 🛠️ &nbsp;Featured Projects
 
 | Project | What it does | Stack |
 |:--|:--|:--|
@@ -189,33 +219,35 @@ Building and supporting enterprise integrations for Telecom and FinTech platform
 | **Jenkins CI/CD Flask APIs** | Flask APIs with an automated build and deploy pipeline | `Flask` `Jenkins` `Docker` `AWS EC2` |
 | **Kidney Stone Prediction** | ML-based prediction with patient management (academic) | `Django` `SQLite` `ML` |
 
-<br/>
+---
 
-## `07` &nbsp;Education
+## 🎓 &nbsp;Education
 
 **BS Computer Science** — National University of Modern Languages (NUML) · 2021 – 2025
 CTF Participation Certificate — Military College of Signals
 
-<br/>
+---
 
-## `08` &nbsp;Currently
+## 📡 &nbsp;Currently
 
 ```text
-$ cat currently.txt
-  ▸ building enterprise integrations for Telecom & FinTech
-  ▸ going deeper on WSO2 API Manager, Micro Integrator & Identity Server
-  ▸ exploring Kubernetes, OpenShift & CI/CD automation
-  ▸ studying distributed systems & event-driven architecture
+$ tail -f currently.log
+[ACTIVE]   building enterprise integrations for Telecom & FinTech
+[LEARNING] WSO2 API Manager, Micro Integrator & Identity Server in depth
+[EXPLORE]  Kubernetes, OpenShift & CI/CD automation
+[STUDY]    distributed systems & event-driven architecture
 ```
-
-<br/>
 
 <div align="center">
 
-### Let's build something reliable.
+<br/>
+
+**Let's build something reliable.**
 
 <a href="mailto:usmanfarooq317@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff"/></a>
 <a href="https://linkedin.com/in/usmanfarooq317"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff"/></a>
 <a href="https://usman-portfolio-liard.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=58a6ff"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0d1117,100:1f6feb&section=footer" width="100%" alt=""/>
 
 </div>
